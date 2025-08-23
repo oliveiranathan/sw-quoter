@@ -1,0 +1,34 @@
+Problem Statement:
+
+We are starting a new business of delivering (vehicles) across the galaxy. Our sales team has aggressive sales targets to
+hit (in order to make us all rich). To achieve these targets, our sales team must be able to quickly provide (quotes) to
+our customers but they don’t have the time to manually generate it.
+
+Questions our sales team will have to answer in order to provide a quote to a customer:
+
+    What is the (list of vehicle names) that will be transported?
+
+    How far away (in MegaLights) are the vehicles expected to be transported?
+
+
+Information our sales teams wants in the quote:
+
+    The (cheapest starship) we can use to transport the specified vehicles (since most of our customers are cheap)
+
+    The (fastest starship) we can use to transport the specified vehicles (since sometimes there are unavoidable emergencies)
+
+    A recommendation for an up-sell. This should be the (next fastest starship) after the cheapest starship (if one exists).
+
+        Note: The (Millennium Falcon can never be an up-sale) ship because they often don't deliver without damage to the cargo!
+
+
+Considerations:
+
+    All of the data we need to run our business is available via the API available at https://swapi.dev
+
+    Our sales team is made up of robots so the format of the quote should be machine readable.
+
+    Cost is the (total cost in credits for the delivery, including cost of the crew). We will always staff the starship
+    with the (minimum number of crew) and each (crew member earns 100 credits per day of travel).
+
+    A lot of our customers are wookies.

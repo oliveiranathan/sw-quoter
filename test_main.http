@@ -1,0 +1,23 @@
+###
+POST http://localhost:8000/quote
+
+{
+    "vehicles_list": ["Vehicle 1", "Vehicle 2"],
+    "distance": 12345
+}
+
+###
+POST http://localhost:8000/quote
+
+{
+    "vehicles_list": ["Snowspeeder", "Sand Crawler"],
+    "distance": 12345
+}
+
+###
+POST http://localhost:8000/quote
+
+{
+    "vehicles_list": ["Snowspeeder", "Sand Crawler"],
+    "distance": 1
+}
