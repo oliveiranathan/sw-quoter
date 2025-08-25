@@ -93,11 +93,9 @@ def calculate_quote(vehicle_names, distance):
     possible_starships.sort(key=lambda starship: starship.operation_cost(distance))
     cheapest_starship = possible_starships[0]
 
-    upsell = None
-    if len(possible_starships) > 1 and possible_starships[1].name != "Millennium Falcon":
-        upsell = possible_starships[1]
-    elif len(possible_starships) > 2:
-        upsell = possible_starships[2]
+    upsells = [starship for starship in possible_starships[1:]
+               if starship.name != "Millennium Falcon" and starship.mega_lights > cheapest_starship.mega_lights]
+    upsell = upsells[0] if upsells else None
 
     return QuoteResponse(
         cheapest_starship=cheapest_starship.name,
